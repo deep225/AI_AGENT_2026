@@ -1,1 +1,6 @@
-This is mysql.
+MySQL is a relational database management system.
+It stores structured data using tables,
+rowws,
+and columns.
+
+SQL is used to query data.
