@@ -1,0 +1,6 @@
+Python is a high level programmning Language.
+It is widely used for Artificial Intelligence,
+Maching Learning,
+Data Science,
+Automation
+and Web Development.
